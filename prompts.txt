@@ -1,0 +1,15 @@
+LAB 8 — PROMPTS UTILIZADOS
+Ferramenta: ChatGPT (GPT-6)
+Data: 29/11/2026
+
+PROMPT 1 — EXPLICAÇÃO CONCEITUAL SIMPLES
+Explique o que é um algoritmo.
+
+PROMPT 2 — EXPLICAÇÃO CONCEITUAL ELABORADA
+Explique o conceito de algoritmo para estudantes iniciantes de Introdução à Ciência da Computação. Use linguagem simples, apresente uma definição, uma analogia do cotidiano e um exemplo curto em pseudocódigo. Organize a resposta em tópicos e finalize explicando por que algoritmos são importantes na programação.
+
+PROMPT 3 — GERAÇÃO INICIAL DE CÓDIGO
+Crie um pequeno programa que receba notas de um estudante, calcule a média e informe se ele foi aprovado ou reprovado.
+
+PROMPT 4 — GERAÇÃO DE CÓDIGO COM REQUISITOS MELHORADOS
+Escreva um programa em Python para iniciantes que receba várias notas de 0 a 10, calcule a média aritmética e informe “Aprovado” quando a média for maior ou igual a 7 e “Reprovado” caso contrário. Use funções separadas para calcular a média e determinar a situação. Inclua comentários ou docstrings em português, explique o código em nível iniciante, mostre um exemplo de entrada e saída, valide lista vazia, valores fora do intervalo e entradas não numéricas, e apresente pelo menos dois casos de teste. Não use bibliotecas externas nem recursos avançados.
